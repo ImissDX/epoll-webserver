@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0b3b5a 100%);
+    color: #0f172a;
+}
+
+.card {
+    width: 420px;
+    max-width: calc(100vw - 32px);
+    padding: 32px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.subtitle {
+    margin: 6px 0 24px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.tab {
+    flex: 1;
+    padding: 9px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #475569;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tab.active {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+}
+
+label {
+    display: block;
+    margin-bottom: 14px;
+    font-size: 13px;
+    color: #334155;
+}
+
+input {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button[type="submit"], .secondary {
+    width: 100%;
+    padding: 11px 0;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.secondary {
+    margin-top: 12px;
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.secondary:hover {
+    background: #cbd5e1;
+}
+
+.message {
+    min-height: 20px;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+.message.success {
+    color: #15803d;
+}
+
+.message.error {
+    color: #b91c1c;
+}
+
+.hidden {
+    display: none;
+}
+
+section h2 {
+    margin: 20px 0 8px;
+    font-size: 18px;
+}
+
+section p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.hint {
+    color: #64748b;
+    font-size: 12px;
+}
+
+footer {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+}

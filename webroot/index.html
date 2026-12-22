@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>epoll Web 服务器 · 演示</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="card">
+    <header>
+        <h1>epoll Web 服务器</h1>
+        <p class="subtitle">epoll ET + 线程池 + MySQL + Redis</p>
+    </header>
+
+    <div class="tabs">
+        <button type="button" data-tab="login" class="tab active">登录</button>
+        <button type="button" data-tab="register" class="tab">注册</button>
+    </div>
+
+    <form id="authForm">
+        <label>用户名
+            <input id="username" name="username" autocomplete="username"
+                   placeholder="3-32 位字母、数字或下划线" required>
+        </label>
+        <label>密码
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                   placeholder="6-64 位" required>
+        </label>
+        <button type="submit" id="submitBtn">登录</button>
+    </form>
+
+    <div id="message" class="message" role="alert"></div>
+
+    <section id="profileBox" class="hidden">
+        <h2>你好，<span id="profileUser"></span></h2>
+        <p>注册时间：<span id="profileCreated"></span></p>
+        <p class="hint">数据来源：<span id="profileCache"></span></p>
+        <button type="button" id="logoutBtn" class="secondary">退出登录</button>
+    </section>
+
+    <footer>
+        <span id="health" class="hint">正在检查服务状态…</span>
+    </footer>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

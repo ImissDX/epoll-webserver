@@ -1,0 +1,6 @@
+build/
+*.exe
+*.o
+unit_test_config.ini
+server.log
+server.pid
